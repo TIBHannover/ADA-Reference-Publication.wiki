@@ -48,11 +48,11 @@ Linking to other formats and the repo.
 
 * To start with I have used an area in navigation about ToC to put in some place holders. This seems like a good site for linking to formats for now.
 * Formats added are: PDF, print (meaning print-on-demand), ebook, Git, Webbook (short name for Vivliostyle Paged Web)
-* It is not obvious how to create a set of static links to the content in the book repo, except for the PDF and Vivliostyle version. I will list the issues below. The objective is to have a setup where all the desired links are made automatically, either by being fixed addresses or in some other way.
-  * PDF - this can work in that the Template repo
-  * Webbook Vivliostyle
-  * Print on demand
-  * eBook
-  * Git
+* It is not obvious how to create a set of static links to the content in the book repo, except for the PDF and Vivliostyle version. I will list the issues below. The objective is to have a setup where all the desired links are made automatically, either by being fixed addresses or in some other way. These links can have a default minimum set, like Git, eBook, Webbook. With others being able to be uncommented by the maintainer.
+  * PDF - this can work in that the Template repo can contain a diretcory /pdf/ and the maintainer adds the manually generated PDF to the directory, naming the file book.pdf
+  * Webbook Vivliostyle - this can work if we host Vivlioytle on the repo and make a locak link to the /uhtml/index.html file. Unsure if this is a good idea?
+  * Print on demand - it would seem best that this is an optional link for the maintainer. A. To a page in the front matter, or an expernal link? A front matter page can allow the user to add a mlist of addresses and informtaion there B. Am external link can be to a repo page or other sales site. Even when selling on Amazon you want to list a variety of regional Amazon's.
+  * eBook - problem here is that the file name changed depending on the book name
+  * Git - dotn know how to have a realive link to a repo home for Github pages
 * A template repo - the proposal is that there would be a template repo that users checkout and then output their book to from Fidus Writer. If the repo is checked out as a fork, then they can accept upstream updates.
 
