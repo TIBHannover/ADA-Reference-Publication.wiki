@@ -48,5 +48,11 @@ Linking to other formats and the repo.
 
 * To start with I have used an area in navigation about ToC to put in some place holders. This seems like a good site for linking to formats for now.
 * Formats added are: PDF, print (meaning print-on-demand), ebook, Git, Webbook (short name for Vivliostyle Paged Web)
-* It is not obvious how to create a set of static links to the content in the book repo, except for the PDF and Vivliostyle version. I will list the issues below.
+* It is not obvious how to create a set of static links to the content in the book repo, except for the PDF and Vivliostyle version. I will list the issues below. The objective is to have a setup where all the desired links are made automatically, either by being fixed addresses or in some other way.
+  * PDF - this can work in that the Template repo
+  * Webbook Vivliostyle
+  * Print on demand
+  * eBook
+  * Git
+* A template repo - the proposal is that there would be a template repo that users checkout and then output their book to from Fidus Writer. If the repo is checked out as a fork, then they can accept upstream updates.
 
