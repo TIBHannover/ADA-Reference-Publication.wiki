@@ -1,3 +1,40 @@
+# Resource locations for the job
+
+* Output repo (fork if you want to edit): https://github.com/TIBHannover/ADA-Reference-Publication 
+* Fidus files: https://write.handbuch.io/books/ 
+
+book name - Benchmark Report 
+
+Documents and book part labels: 
+
+1. Book part: About the book
+
+1 Copyright Page
+				
+2 Acknowledgements
+				
+3 Contributors	
+			
+4 Foreword	
+			
+2. Book part: Chapters
+
+5 Text Section (Chapter 1)	
+			
+6 Text Section (Chapter 2)	
+			
+7 Text Section (Chapter 3)	
+			
+3. Book part: Back matter
+
+8 Back Matter
+
+* Issue reporting - https://github.com/TIBHannover/ADA-Reference-Publication/issues
+* Project track - https://github.com/TIBHannover/ADA-Reference-Publication/projects/1
+* Documentation - https://github.com/TIBHannover/ADA-Reference-Publication/wiki
+
+Note: Related documentation. There is other documentation related specifcally to getting 'internal' document features to work as outputs from Fidus Writer for processing by different outputs, including Vivliostyle.
+
 # Task areas
 
 To get the configuration of the UHTML use in our setup to work as we would like a number of issues need addressing.
