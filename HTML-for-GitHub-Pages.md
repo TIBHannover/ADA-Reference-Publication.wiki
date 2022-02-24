@@ -36,6 +36,10 @@ Linking to other formats and the repo.
   * Top level sections can be change via the use of Fidus Parts of a Book sections and ordering articles in the Fidus book maker tool. Although this touches on the long standing problem that we eventually will need different section orders per output format.
     * There is an 'Internals' question here about whether we need these parts of a book to make section for structure, or / and if we want them to make H1s, which are also used inline?
 
+* Left Navigation
+  * Currently showing all levels. Instead we should have the H1s from the Book parts from Fidus Writer and the class - article titles, followed by H2. Then anything below that is hidden with a arrow indicating collapsed subsections.
+  * There are numberling issues and indent issues - but these are not the priority issue.
+
 ## Internals tasks
 
 * Front cover artwork - the first solution to this problem is not to have any on the web view. The front cover artwork can be in the other format and manually the creators can add it to the imprint page, or the like.
