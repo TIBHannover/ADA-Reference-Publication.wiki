@@ -37,7 +37,8 @@ Linking to other formats and the repo.
     * There is an 'Internals' question here about whether we need these parts of a book to make section for structure, or / and if we want them to make H1s, which are also used inline?
 
 * Left Navigation
-  * Currently showing all levels. Instead we should have the H1s from the Book parts from Fidus Writer and the class - article titles, followed by H2. Then anything below that is hidden with a arrow indicating collapsed subsections.
+  * Currently showing all levels. Instead we should have only two level show: The H1s from the Fidus Book parts and the CSS class - article title - which is the Fidus Document Title. Then anything below that is hidden with a arrow indicating collapsed subsections.
+  * Note the section titles do highlight when the document is scrolled, this could mean sections open when they are arrived at in the Navigation. Hard to know as in the original Docsify there are separate html documents that are concatonated and pagination is used. We are not using pagination at present. Even if we did, it might mean we need to look at hour header hierarchy as there is a mixture of classes and lots og H1s.
   * There are numberling issues and indent issues - but these are not the priority issue.
 
 ## Internals tasks
