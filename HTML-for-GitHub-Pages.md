@@ -2,6 +2,8 @@
 
 To get the configuration of the UHTML use in our setup to work as we would like a number of issues need addressing.
 
+The working approach is to in rounds of improvement, firstly prioritising the bigger issues across the task area, and then additing additional rounds to fix smaller or earier problems, and to look for improvements, e.g., search is not essential to start with.
+
 UHTML using Docsify - https://tibhannover.github.io/ADA-Reference-Publication/
 
 Docsify - https://cs4rl.github.io/guide/
