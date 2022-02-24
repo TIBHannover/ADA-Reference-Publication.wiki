@@ -14,7 +14,7 @@ Project - https://github.com/TIBHannover/ADA-Reference-Publication/projects/1
 
 This is the first priority.
 
-This covers the left navigation and the 'on the page ToC' inline contents.
+This covers the left navigation and the 'on the page ToC' inline Contents.
 
 ## Internals
 
@@ -25,3 +25,24 @@ The first goal is that these are correct and not faulty.
 ## Externals
 
 Linking to other formats and the repo.
+
+# Tasks
+
+## Navigation tasks
+
+* 'on the page ToC' inline Contents
+  * Fidus Book Part make the H1
+  * The level down is made by class 'article title' - is our structure OK here in terms of being able to make a heirarchal set of headers into a ToC: H1, H2, H3, etc?
+  * Top level sections can be change via the use of Fidus Parts of a Book sections and ordering articles in the Fidus book maker tool. Although this touches on the long standing problem that we eventually will need different section orders per output format.
+    * There is an 'Internals' question here about whether we need these parts of a book to make section for structure, or / and if we want them to make H1s, which are also used inline?
+
+## Internals tasks
+
+* Front cover artwork - the first solution to this problem is not to have any on the web view. The front cover artwork can be in the other format and manually the creators can add it to the imprint page, or the like.
+     
+## Externals tasks
+
+* To start with I have used an area in navigation about ToC to put in some place holders. This seems like a good site for linking to formats for now.
+* Formats added are: PDF, print (meaning print-on-demand), ebook, Git, Webbook (short name for Vivliostyle Paged Web)
+* It is not obvious how to create a set of static links to the content in the book repo, except for the PDF and Vivliostyle version. I will list the issues below.
+
