@@ -31,6 +31,7 @@ Documents and book part labels:
 
 * Issue reporting - https://github.com/TIBHannover/ADA-Reference-Publication/issues
 * Project track - https://github.com/TIBHannover/ADA-Reference-Publication/projects/1
+* Work Packages - https://github.com/TIBHannover/ADA-Reference-Publication/wiki/uhtml-work-packages
 * Documentation - https://github.com/TIBHannover/ADA-Reference-Publication/wiki
 
 Note: Related documentation. There is other documentation related specifcally to getting 'internal' document features to work as outputs from Fidus Writer for processing by different outputs, including Vivliostyle. MVP list https://github.com/Health-Sprints/A-Machine/issues see label #MVP+α+Must
