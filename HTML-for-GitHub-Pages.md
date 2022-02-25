@@ -95,3 +95,12 @@ Linking to other formats and the repo.
   * Git - dotn know how to have a realive link to a repo home for Github pages
 * A template repo - the proposal is that there would be a template repo that users checkout and then output their book to from Fidus Writer. If the repo is checked out as a fork, then they can accept upstream updates.
 
+# Implementation
+
+## A GitHub Template
+
+The idea is that a template repository exists that users fork and then output their Fidus content too.
+
+* What should be in the template?
+* How do you create a Github template, fork, and output?
+
