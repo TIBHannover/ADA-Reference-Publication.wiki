@@ -104,3 +104,6 @@ The idea is that a template repository exists that users fork and then output th
 * What should be in the template?
 * How do you create a Github template, fork, and output?
 
+# Route to implementing as a Template for other to use
+
+1. Fork and output uhtml content from another book using Comphy elephant theme 4.3.22 SW
